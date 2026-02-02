@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NextMind Hub</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a0f3b;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* COLORS */
+    :root {
+      --neon: #c800ff;
+      --dark: #0a0f3b;
+      --card: #11184a;
+    }
+
+    /* GLOBAL */
+    section { padding: 80px 20px; }
+    .container { max-width: 1200px; margin: auto; }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: var(--neon);
+      color: #fff;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover { box-shadow: 0 0 20px var(--neon); }
+
+    /* HERO */
+    #hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    #hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("hero-digital-brain.jpg") center/cover no-repeat;
+      opacity: 0.12;
+      z-index: -1;
+    }
+
+    #hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    #hero p {
+      font-size: 1.5rem;
+      margin-bottom: 35px;
+      color: #e0d8ff;
+    }
+
+    /* CARDS */
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .grid-4 {
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid var(--neon);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      box-shadow: 0 0 18px var(--neon);
+    }
+
+    /* SKILLS */
+    .skill-card img {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .skill-card h3 {
+      margin-bottom: 10px;
+    }
+
+    /* STEPS */
+    .steps {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .step {
+      flex: 1 1 250px;
+      text-align: center;
+    }
+
+    /* FORMS */
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: var(--card);
+      padding: 35px;
+      border-radius: 16px;
+      border: 1px solid var(--neon);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, select {
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    button {
+      border: none;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #050824;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    footer a:hover { color: var(--neon); }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      #hero h1 { font-size: 2.2rem; }
+      #hero p { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <h1>Baro Xirfado Shaqeeya – Ma Aha Courses Kaliya</h1>
+      <p>NextMind Hub: Baro, Dhis, Caddee, Guuleyso</p>
+      <a href="#register" class="btn">Bilow Xirfad Maanta →</a>
+    </div>
+  </section>
+
+  <!-- PROBLEM / SOLUTION -->
+  <section>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>❌ Dhibaatada</h2>
+        <p>Dhalinyaradu waxay daawadaan casharro, laakiin xirfad dhab ah ma helaan.</p>
+      </div>
+      <div class="card">
+        <h2>✅ Xalka</h2>
+        <p>Micro-Skills System – casharro gaagaaban, proof-based, natiijo muuqata.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <div class="container grid grid-4">
+      <div class="card skill-card">
+        <img src="nocode.jpg" alt="">
+        <h3>No-Code Websites</h3>
+        <p>Baro dhisida websaydhyada adigoon code garanaynin.</p>
+        <a href="#register" class="btn">Baro Hadda</a>
+      </div>
+
+      <div class="card skill-card">
+        <img src="ai-tools.jpg" alt="">
+        <h3>AI Tools</h3>
+        <p>Ka faa’iidayso AI si aad xirfadahaaga u kordhiso.</p>
+        <a href="#register" class="btn">Baro Hadda</a>
+      </div>
+
+      <div class="card skill-card">
+        <img src="video-editing.jpg" alt="">
+        <h3>Video Editing</h3>
+        <p>Baro tafatirka muuqaalada casriga ah.</p>
+        <a href="#register" class="btn">Baro Hadda</a>
+      </div>
+
+      <div class="card skill-card">
+        <img src="online-business.jpg" alt="">
+        <h3>Online Business & Branding</h3>
+        <p>Dhiso ganacsi online iyo sumad shakhsi.</p>
+        <a href="#register" class="btn">Baro Hadda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <div class="container steps">
+      <div class="card step">
+        <h3>1. Dooro Skill</h3>
+        <p>Xulo xirfadda aad rabto.</p>
+      </div>
+      <div class="card step">
+        <h3>2. Baro Cashar Gaaban</h3>
+        <p>Casharro kooban oo wax ku ool ah.</p>
+      </div>
+      <div class="card step">
+        <h3>3. Soo Gudbi Proof</h3>
+        <p>Caddee waxa aad dhistay.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI MENTOR -->
+  <section>
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>🤖 AI Mentor</h2>
+        <p>NextMind Hub waxay noqon doontaa AI Mentor kuu gaar ah.</p>
+        <a href="#register" class="btn">Join Waitlist</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register">
+    <form>
+      <input type="text" placeholder="Magacaaga" required>
+      <input type="email" placeholder="Emailkaaga" required>
+      <input type="tel" placeholder="Telefoon" required>
+      <select required>
+        <option value="">Dooro Skill</option>
+        <option>No-Code Websites</option>
+        <option>AI Tools</option>
+        <option>Video Editing</option>
+        <option>Online Business</option>
+      </select>
+      <button class="btn">Diiwaangeli</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      <a href="#">About</a> |
+      <a href="#register">Skills</a> |
+      <a href="#">Contact</a>
+    </p>
+    <p>📧 info@nextmindhub.com | 📞 +2520672187444</p>
+  </footer>
+
+</body>
+</html>
